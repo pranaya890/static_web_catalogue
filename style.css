@@ -24,6 +24,33 @@ header {
 }
 
 /* -----------------------------
+   Navigation Bar
+----------------------------- */
+nav {
+    background-color: #d4b2a7;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px 0;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    background-color: #b88f7b;
+}
+
+
+/* -----------------------------
    Main Section
 ----------------------------- */
 main {
@@ -32,17 +59,16 @@ main {
 }
 
 /* -----------------------------
-   Buttons (Used on Home and Back)
+   Buttons (used in cards)
 ----------------------------- */
 .btn {
     background-color: #d4b2a7;
     color: white;
     border: none;
-    padding: 15px 35px;
-    border-radius: 10px;
+    padding: 10px 25px;
+    border-radius: 8px;
     cursor: pointer;
-    font-size: 18px;
-    font-weight: 500;
+    font-size: 16px;
     transition: all 0.3s ease;
     box-shadow: 0 3px 6px rgba(0,0,0,0.15);
 }
@@ -53,18 +79,7 @@ main {
 }
 
 /* -----------------------------
-   Button Container (Home Page)
------------------------------ */
-.button-container {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 25px;
-    margin-top: 40px;
-}
-
-/* -----------------------------
-   Product Grid (Category Pages)
+   Product Grid (Home + Category Pages)
 ----------------------------- */
 .product-grid {
     display: grid;
@@ -83,6 +98,7 @@ main {
     text-align: center;
     padding: 20px 15px;
     transition: transform 0.25s, box-shadow 0.25s;
+    cursor: pointer;
 }
 
 .product-card:hover {
@@ -104,7 +120,7 @@ main {
 .product-card p {
     font-size: 14px;
     color: #666;
-    margin-bottom: 0;
+    margin-bottom: 15px;
 }
 
 /* -----------------------------
@@ -143,8 +159,8 @@ footer a:hover {
     }
 
     .btn {
-        padding: 12px 25px;
-        font-size: 16px;
+        padding: 8px 20px;
+        font-size: 15px;
     }
 
     footer {
